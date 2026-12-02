@@ -8,3 +8,7 @@ ref = "f2f1db436ee5ad21bcc50269cb747abf6f391e65"
 [[release]]
 version = "0.1.1"
 ref = "83253c19972e60f57b5ff1139d0b83c57937ffe0"
+
+[[release]]
+version = "0.2.0"
+ref = "b25117ef7a20a9540447fc1f147af063dcd255c6"
